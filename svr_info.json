@@ -1,0 +1,18 @@
+[
+  {
+    "name": "SanTrope RP",
+    "addr": "80.242.59.112:5025",
+    "gamemode": "SAMP",
+    "players": 0,
+    "maxplayers": 1000,
+    "api": "https://raw.githubusercontent.com/GITHUB_USER/GITHUB_REPO/main/urls.json"
+  },
+  {
+    "name": "SanTrope RP Test",
+    "addr": "94.249.144.13:7777",
+    "gamemode": "Android | Mobile",
+    "players": 70,
+    "maxplayers": 997,
+    "api": "https://raw.githubusercontent.com/GITHUB_USER/GITHUB_REPO/main/urls.json"
+  }
+]
