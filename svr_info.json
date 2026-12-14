@@ -5,7 +5,7 @@
     "gamemode": "SAMP",
     "players": 0,
     "maxplayers": 1000,
-    "api": "https://raw.githubusercontent.com/GITHUB_USER/GITHUB_REPO/main/urls.json"
+    "api": "https://raw.githubusercontent.com/LeoNion2007/santroperptest/refs/heads/main/urls.json"
   },
   {
     "name": "SanTrope RP Test",
@@ -13,6 +13,6 @@
     "gamemode": "Android | Mobile",
     "players": 70,
     "maxplayers": 997,
-    "api": "https://raw.githubusercontent.com/GITHUB_USER/GITHUB_REPO/main/urls.json"
+    "api": "https://raw.githubusercontent.com/LeoNion2007/santroperptest/refs/heads/main/urls.json"
   }
 ]
